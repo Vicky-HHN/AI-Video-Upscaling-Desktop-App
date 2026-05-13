@@ -1,0 +1,13 @@
+PyQt6
+torch
+torchvision
+opencv-python
+scikit-image
+GPUtil
+psutil
+matplotlib
+huggingface_hub
+numpy
+requests
+tqdm
+Pillow
